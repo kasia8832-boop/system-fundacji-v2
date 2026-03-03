@@ -1,0 +1,9 @@
+streamlit
+pandas
+werkzeug
+requests
+streamlit-lottie
+pytz
+pytest
+SQLAlchemy
+Pillow
